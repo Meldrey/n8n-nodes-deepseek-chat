@@ -22,8 +22,8 @@
   },
   "peerDependencies": { "n8n-workflow": ">=1.0.0" },
   "dependencies": {
-    "@langchain/deepseek": "^0.1.0",
-    "@langchain/core": "^0.3.0"
+    "@langchain/deepseek": "^1.0.24",
+    "@langchain/core": "^1.1.39"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
